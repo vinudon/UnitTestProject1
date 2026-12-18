@@ -1,9 +1,16 @@
-﻿Imports System.Text
-Imports Microsoft.VisualStudio.TestTools.UnitTesting
+﻿<TestClass()>
+Public Class UnitTest1
 
-<TestClass()> Public Class UnitTest1
+    <TestMethod()>
+    Public Sub TestMethod1()
 
-    <TestMethod()> Public Sub TestMethod1()
+        Dim a As Integer = 10
+        Dim b As Integer = 20
+
+        Dim result As Integer = a + b
+
+        Assert.AreEqual(30, result)
+
     End Sub
 
 End Class
